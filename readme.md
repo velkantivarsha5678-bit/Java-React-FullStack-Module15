@@ -49,9 +49,7 @@ Course Stats: What You’ll Get
 - 🔄 Yearly Updates: Stay in sync with the latest trends and best practices in SpringBoot and React as technology evolves.
 - 🎫 Lifetime Access: Your one-time enrollment grants you unrestricted access to all current and future course content — forever.
 
-GitHub:- https://github.com/rahulsahay19/Java-React-FullStack
 
-Enroll here:- https://www.udemy.com/course/building-fullstack-e-commerce-app-using-springboot-react/?couponCode=OFFER-PRICE
 
 Solution Walkthrough:
 
